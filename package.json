@@ -1,0 +1,25 @@
+{
+	"name": "orpc-pino-cloudlare-worker",
+	"version": "0.0.0",
+	"private": true,
+	"scripts": {
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev",
+		"start": "wrangler dev",
+		"test": "vitest",
+		"cf-typegen": "wrangler types"
+	},
+	"devDependencies": {
+		"@cloudflare/vitest-pool-workers": "^0.8.19",
+		"typescript": "^5.5.2",
+		"vitest": "~3.2.0",
+		"wrangler": "^4.54.0"
+	},
+	"dependencies": {
+		"@orpc/client": "^1.13.2",
+		"@orpc/experimental-pino": "^1.13.2",
+		"@orpc/openapi": "^1.13.2",
+		"@orpc/server": "^1.13.2",
+		"pino": "^10.1.0"
+	}
+}
